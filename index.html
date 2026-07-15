@@ -1,0 +1,73 @@
+<!DOCTYPE html>
+<html lang="it">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Reevlo — Libretto di Manutenzione Digitale</title>
+<meta name="description" content="Reevlo, il libretto digitale smart per la manutenzione dei tuoi veicoli. Privacy policy e termini di servizio.">
+<style>
+  :root {
+    color-scheme: light dark;
+    --bg: #ffffff;
+    --fg: #111111;
+    --muted: #666666;
+    --border: #e2e2e2;
+    --accent: #111111;
+  }
+  @media (prefers-color-scheme: dark) {
+    :root {
+      --bg: #111111;
+      --fg: #f2f2f2;
+      --muted: #9a9a9a;
+      --border: #2c2c2c;
+      --accent: #f2f2f2;
+    }
+  }
+  * { box-sizing: border-box; }
+  body {
+    margin: 0;
+    font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
+    background: var(--bg);
+    color: var(--fg);
+    line-height: 1.6;
+  }
+  main {
+    max-width: 640px;
+    margin: 0 auto;
+    padding: 48px 24px 64px;
+  }
+  h1 { font-size: 2rem; margin: 0 0 4px; letter-spacing: -0.02em; }
+  .tagline { color: var(--muted); margin: 0 0 40px; }
+  .links { display: flex; flex-direction: column; gap: 12px; }
+  .links a {
+    display: block;
+    padding: 16px 20px;
+    border: 1px solid var(--border);
+    border-radius: 8px;
+    color: var(--fg);
+    text-decoration: none;
+    font-weight: 600;
+  }
+  .links a:hover { border-color: var(--accent); }
+  .links a span { display: block; font-weight: 400; font-size: 0.875rem; color: var(--muted); margin-top: 2px; }
+  footer { margin-top: 48px; font-size: 0.875rem; color: var(--muted); }
+  footer a { color: var(--muted); }
+</style>
+</head>
+<body>
+<main>
+  <h1>Reevlo</h1>
+  <p class="tagline">Il libretto digitale smart per la manutenzione dei tuoi veicoli.</p>
+
+  <nav class="links">
+    <a href="privacy.html">Privacy Policy<span>Come trattiamo i tuoi dati personali</span></a>
+    <a href="terms.html">Termini di Servizio<span>Le condizioni di utilizzo dell'app</span></a>
+    <a href="mailto:lucaddddeveloper@gmail.com">Supporto<span>lucaddddeveloper@gmail.com</span></a>
+  </nav>
+
+  <footer>
+    <p>© 2026 Reevlo — Libretto di Manutenzione Digitale</p>
+  </footer>
+</main>
+</body>
+</html>
